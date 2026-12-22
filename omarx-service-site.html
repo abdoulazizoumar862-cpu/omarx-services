@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ØMARX SERVICE — Création d'affiches, logos, photos anime et contenus personnalisés. Donnez vie à vos idées.">
+  <meta name="theme-color" content="#0756b8">
+  <title>ØMARX SERVICE | Donnez vie à vos idées</title>
+  <style>
+    :root{--blue:#0756b8;--deep:#063778;--sky:#eaf4ff;--ink:#10243e;--muted:#5c6d82;--white:#fff;--line:#d9e7f6}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.25rem;font-weight:900;letter-spacing:.4px;color:var(--deep)}
+    .brand span{color:var(--blue)}
+    nav{display:flex;gap:22px;align-items:center;font-size:.93rem;font-weight:700}
+    nav a:hover{color:var(--blue)}
+    .menu{display:none;border:0;background:var(--sky);padding:9px 12px;border-radius:10px;font-size:1.1rem}
+    .hero{background:linear-gradient(135deg,#f4f9ff 0%,#e5f1ff 55%,#d5eaff 100%);padding:88px 0 80px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;background:#fff;color:var(--blue);border:1px solid #c7ddf6;border-radius:99px;padding:7px 14px;font-size:.82rem;font-weight:800}
+    h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.04;letter-spacing:-2px;margin:20px 0;color:var(--deep)}
+    h1 span{color:var(--blue)}
+    .hero p{font-size:1.12rem;color:var(--muted);max-width:560px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:800;border:2px solid var(--blue);transition:.2s}
+    .primary{background:var(--blue);color:#fff}.primary:hover{background:var(--deep);border-color:var(--deep)}
+    .secondary{color:var(--blue);background:#fff}.secondary:hover{background:var(--sky)}
+    .hero-card{background:#fff;border:1px solid #d3e5f8;border-radius:26px;padding:28px;box-shadow:0 20px 55px rgba(7,86,184,.12);transform:rotate(2deg)}
+    .mock-top{height:12px;width:76px;border-radius:10px;background:#b8d8fa;margin-bottom:25px}
+    .mock-title{font-size:1.7rem;font-weight:900;color:var(--deep);line-height:1.15}
+    .mock-title span{color:var(--blue)}
+    .mock-bars{display:grid;gap:10px;margin:22px 0}
+    .mock-bars i{height:10px;border-radius:20px;background:#e5effa;display:block}
+    .mock-bars i:nth-child(1){width:95%}.mock-bars i:nth-child(2){width:72%}.mock-bars i:nth-child(3){width:84%}
+    .mock-stamps{display:flex;gap:9px;flex-wrap:wrap}
+    .mock-stamps b{font-size:.75rem;color:var(--blue);background:var(--sky);padding:8px 10px;border-radius:8px}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+    .section-head h2{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--deep);margin:0 0 10px}
+    .section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-panel{background:var(--sky);border-radius:22px;padding:30px;border:1px solid var(--line)}
+    .about-panel strong{display:block;font-size:1.2rem;color:var(--deep);margin-bottom:8px}
+    .checklist{padding:0;list-style:none;display:grid;gap:12px}
+    .checklist li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:10px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:18px;padding:23px;background:#fff;box-shadow:0 8px 24px rgba(16,36,62,.04)}
+    .symbol{width:46px;height:46px;border-radius:13px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:1.3rem;font-weight:900;margin-bottom:15px}
+    .card h3{margin:0 0 8px;color:var(--deep)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .price{font-size:1.45rem;color:var(--blue);font-weight:900;margin-top:15px}
+    .price small{font-size:.78rem;color:var(--muted);font-weight:600}
+    .soft{background:#f5f9fe}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .work{min-height:190px;border-radius:18px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(145deg,#dcecff,#f7fbff);border:1px solid var(--line)}
+    .work:nth-child(2){background:linear-gradient(145deg,#c8e0ff,#f7fbff)}
+    .work:nth-child(3){background:linear-gradient(145deg,#e4edff,#fff)}
+    .work .tag{font-size:.72rem;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:1px}
+    .work strong{font-size:1.2rem;color:var(--deep)}
+    .gallery-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:17px}
+    .review{background:#fff;border:1px dashed #a9c8eb;border-radius:18px;padding:25px;text-align:center;color:var(--muted)}
+    .review strong{display:block;color:var(--deep);font-size:1.05rem;margin-bottom:6px}
+    .contact{background:linear-gradient(135deg,var(--deep),var(--blue));color:#fff;text-align:center;border-radius:26px;padding:48px 25px}
+    .contact h2{font-size:2.2rem;margin:0 0 8px}.contact p{color:#e0edff;margin:0 auto 22px;max-width:570px}
+    .contact .btn{background:#fff;color:var(--deep);border-color:#fff}
+    footer{padding:25px 0;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+    @media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.menu{display:block}.hero{padding:60px 0}.hero-grid,.about{grid-template-columns:1fr}.hero-card{transform:none}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+    @media(max-width:430px){.gallery{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#accueil">ØMARX <span>SERVICE</span></a>
+    <button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').style.display=document.querySelector('nav').style.display==='flex'?'none':'flex'">☰</button>
+    <nav>
+      <a href="#apropos">À propos</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="accueil">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">CRÉATIVITÉ • QUALITÉ • RAPIDITÉ</span>
+        <h1>Donnez vie à <span>vos idées.</span></h1>
+        <p>Bienvenue chez ØMARX SERVICE. Nous transformons vos idées en créations visuelles et contenus personnalisés, avec une touche professionnelle et originale.</p>
+        <div class="actions"><a class="btn primary" href="#services">Découvrir nos services</a><a class="btn secondary" href="#contact">Nous contacter</a></div>
+      </div>
+      <div class="hero-card" aria-label="Présentation graphique ØMARX SERVICE">
+        <div class="mock-top"></div>
+        <div class="mock-title">VOS IDÉES.<br><span>NOS CRÉATIONS.</span></div>
+        <div class="mock-bars"><i></i><i></i><i></i></div>
+        <div class="mock-stamps"><b>DESIGN</b><b>PERSONNALISATION</b><b>CRÉATIVITÉ</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apropos">
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow">QUI SOMMES-NOUS ?</span>
+        <h2 style="font-size:2.25rem;color:var(--deep);line-height:1.15">La créativité au service de vos projets.</h2>
+        <p style="color:var(--muted)">ØMARX SERVICE est un service créatif qui propose des réalisations personnalisées pour donner une identité à vos idées, vos événements et vos projets.</p>
+        <ul class="checklist"><li>Un travail soigné et créatif</li><li>Une communication simple et directe</li><li>Des solutions adaptées à vos besoins</li></ul>
+      </div>
+      <div class="about-panel"><strong>Notre engagement</strong><p>Écouter votre idée, comprendre votre besoin et créer un résultat qui vous ressemble.</p><strong>Notre slogan</strong><p>« Donnez vie à vos idées »</p></div>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="wrap">
+      <div class="section-head"><h2>Nos services</h2><p>Des créations personnalisées pour rendre vos projets visibles et mémorables.</p></div>
+      <div class="cards">
+        <article class="card"><div class="symbol">✦</div><h3>Photos style anime</h3><p>Transformez vos photos en créations inspirées de l'univers anime, manga ou cartoon.</p></article>
+        <article class="card"><div class="symbol">♫</div><h3>Chansons personnalisées</h3><p>Une chanson conçue autour de votre idée, d'un prénom, d'un événement ou d'un message.</p></article>
+        <article class="card"><div class="symbol">▣</div><h3>Affiches & annonces</h3><p>Des visuels pour vos annonces, événements, activités et communications.</p></article>
+        <article class="card"><div class="symbol">✎</div><h3>Logos & identité visuelle</h3><p>Des concepts graphiques pour présenter votre activité avec une identité claire.</p></article>
+        <article class="card"><div class="symbol">◈</div><h3>Retouche photo</h3><p>Des ajustements et personnalisations pour mettre vos images en valeur.</p></article>
+        <article class="card"><div class="symbol">＋</div><h3>Créations sur demande</h3><p>Vous avez une idée particulière ? Présentez votre projet et étudions-le ensemble.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <div class="wrap">
+      <div class="section-head"><h2>Nos tarifs</h2><p>Des prix simples et accessibles. Contactez-nous pour une demande spéciale.</p></div>
+      <div class="cards">
+        <article class="card"><h3>Photo style anime</h3><p>Une photo personnalisée en style anime, manga ou cartoon.</p><div class="price">500 F CFA</div></article>
+        <article class="card"><h3>Chanson personnalisée</h3><p>Une chanson créée selon votre thème et votre message.</p><div class="price">1 500 F CFA</div></article>
+        <article class="card"><h3>Affiche / annonce</h3><p>Un visuel personnalisé pour votre annonce ou événement.</p><div class="price">500 F CFA</div></article>
+      </div>
+      <p class="gallery-note">Les tarifs peuvent varier selon la complexité et les demandes particulières.</p>
+    </div>
+  </section>
+
+  <section class="soft" id="galerie">
+    <div class="wrap">
+      <div class="section-head"><h2>Galerie de réalisations</h2><p>Quelques catégories de créations que nous pouvons réaliser.</p></div>
+      <div class="gallery">
+        <div class="work"><span class="tag">Personnalisation</span><strong>Portraits style anime</strong></div>
+        <div class="work"><span class="tag">Communication</span><strong>Affiches & annonces</strong></div>
+        <div class="work"><span class="tag">Identité visuelle</span><strong>Logos & créations</strong></div>
+      </div>
+      <p class="gallery-note">Les exemples visuels de tes propres réalisations pourront être ajoutés ici.</p>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="wrap">
+      <div class="section-head"><h2>Avis des clients</h2><p>La confiance se construit avec chaque projet réalisé.</p></div>
+      <div class="review"><strong>Votre avis compte !</strong>Les témoignages de nos clients seront publiés ici avec leur autorisation.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Parlons de votre idée.</h2>
+        <p>Un projet, une question ou une commande ? Contactez ØMARX SERVICE sur WhatsApp pour en discuter.</p>
+        <!-- Remplacez le numéro ci-dessous par le numéro WhatsApp complet, sans + ni espaces. Exemple de format Niger : 227XXXXXXXX -->
+        <a class="btn" href="https://wa.me/22799328393" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+        <p style="font-size:.78rem;margin:14px 0 0">Écrivez-nous directement sur WhatsApp pour discuter de votre projet.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> ØMARX SERVICE — Donnez vie à vos idées.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
